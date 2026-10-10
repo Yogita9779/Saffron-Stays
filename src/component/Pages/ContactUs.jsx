@@ -238,7 +238,7 @@ const ContactUs = () => {
             data-aos="zoom-in"
           >
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.7138707083573!2d77.31709921075897!3d28.578353575592946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce4595fb7a80d%3A0xff1dc35f4e024e9!2sQSpiders%20Noida-Software%20Development%20Training%20%26%20Placement%20Institute!5e0!3m2!1sen!2sin!4v1776489667186!5m2!1sen!2sin"
+              src="https://maps.google.com/maps?q=123+Hospitality+Lane,+Mumbai,+Maharashtra+400001,+India&t=&z=13&ie=UTF8&iwloc=&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0 }}

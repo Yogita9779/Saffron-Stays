@@ -1,8 +1,28 @@
-# React + Vite
+# Saffron Stays
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a React application built with Vite, Tailwind CSS, and Material UI. It uses a mock backend powered by JSON Server.
 
-Currently, two official plugins are available:
+## Features
+- React 19 frontend with Vite
+- Tailwind CSS and Material UI for styling
+- Mock backend using `json-server` (`api.json`)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Database
+This project uses a mock database via `json-server`. The data is stored in `backend/api.json`.
+
+## How to Run
+
+### 1. Start the Backend
+The backend runs on port 5000 by default.
+```bash
+cd backend
+npm install # if not already installed
+npm start
+```
+
+### 2. Start the Frontend
+The frontend runs using Vite. Open a new terminal and run:
+```bash
+npm install # if not already installed
+npm run dev
+```

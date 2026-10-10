@@ -196,7 +196,7 @@ const Navbar = () => {
             variant="h6"
             sx={{
               fontFamily: "'Waltograph', sans-serif",
-              fontSize: { xs: "16px", sm: "20px", lg: "20px" },
+              fontSize: { xs: "28px", sm: "36px", lg: "44px" },
               fontWeight: "500",
               // paddingLeft : "100px"
             }}

@@ -74482,21 +74482,56 @@
       "contact": "9876543210",
       "password": "123345",
       "id": "I3onkSK"
+    },
+    {
+      "username": "Test",
+      "email": "test@gmail.com",
+      "contact": "9876543210",
+      "password": "123456",
+      "id": "6Eq7Z7W"
+    },
+    {
+      "username": "Suhani ",
+      "email": "suhani123@gmail.com",
+      "contact": "8234566789",
+      "password": "1234567",
+      "id": "VbC8lvQ"
+    },
+    {
+      "username": "Suhani ",
+      "email": "suhani456@gmail.com",
+      "contact": "8234566789",
+      "password": "987654321",
+      "id": "k2uahUN"
+    },
+    {
+      "username": "Suhani",
+      "email": "Suhani@456gmail.com",
+      "contact": "8234566789",
+      "password": "987654321",
+      "id": "e-X78It"
+    },
+    {
+      "username": "user1",
+      "email": "user1@gmail.com",
+      "contact": "8976542321",
+      "password": "1234567",
+      "id": "Ru3SFjo"
+    },
+    {
+      "username": "admin1",
+      "email": "admin1@gmail.com",
+      "contact": "7015319101",
+      "password": "admin1@gmail.com",
+      "id": "jpbixw8"
     }
   ],
   "admin": [
     {
       "username": "admin",
-      "email": "prasadkadam2303@gmail.com",
-      "contact": "8149837983",
-      "password": "Admin@123",
-      "id": "1"
-    },
-    {
-      "username": "admin",
-      "email": "admin1@gmail.com",
+      "email": "admin@gmail.com",
       "contact": "8877665544",
-      "password": "Admin@123456",
+      "password": "admin@123",
       "id": "a3a1"
     }
   ],
@@ -74592,8 +74627,1320 @@
       "id": "bd76"
     }
   ],
-  "bookmark": [],
-  "cart": [],
+  "bookmark": [
+    {
+      "id": "1",
+      "campName": "Serene Valley Homestay",
+      "type": "Couple",
+      "freeServices": [
+        "Free Parking",
+        "Complimentary Drinks"
+      ],
+      "refundPolicy": "Partially Refundable",
+      "prices": {
+        "actual": 23322,
+        "afterDiscount": 15669
+      },
+      "roomsInACamp": [
+        {
+          "type": "1 Bedroom",
+          "beds": "1 Double Bed",
+          "capacity": "sleeps 2 guests"
+        }
+      ],
+      "about": {
+        "info": "Serene Valley Homestay offers a peaceful and luxurious retreat surrounded by nature. Located in a picturesque setting, it's perfect for families, couples, and solo travelers.",
+        "images": [
+          "https://www.hireacamp.com/api/external/image?name=uploads/2e3f1a5a8d214cc0b76900c9db200a1b.jpeg&size=2048x2048&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/ceb649a7c8a240ea983a602839a7ffbd.jpeg&size=2048x2048&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/372d395557664d1e9d2a973bf3c5853d.jpeg&size=2048x2048&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/ea8cd630da894699accd75e853893771.jpeg&size=2048x2048&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/e78ca9c3a14e4a4084708bcc45b1131b.jpeg&size=2048x2048&q=75"
+        ]
+      },
+      "address": {
+        "village": "Pawna Nagar",
+        "tal": "Mahabaleshwar",
+        "dist": "Satara",
+        "location": "https://maps.app.goo.gl/Spot100Location",
+        "map": "<iframe src='https://www.google.com/maps/embed?pb=...' width='600' height='450' style='border:0;'></iframe>",
+        "landmark": "Landmark near Serene Valley Homestay"
+      },
+      "amenities": [
+        "Swimming Pool",
+        "Bonfire",
+        "Caretaker",
+        "Game Room",
+        "Garden",
+        "Restaurant"
+      ],
+      "propertyLayout": {
+        "roomOptions": [
+          {
+            "img": "https://www.example.com/image1.jpg",
+            "qty": 2,
+            "name": "Deluxe Cottage",
+            "beds": "1 Queen Bed",
+            "extra": "Valley View"
+          },
+          {
+            "img": "https://www.example.com/image2.jpg",
+            "qty": 3,
+            "name": "Maharashtrian Style Wada Room",
+            "beds": "2 Single Beds",
+            "extra": "Heritage View"
+          }
+        ],
+        "sharedOptions": [
+          {
+            "img": "https://www.example.com/image3.jpg",
+            "qty": 1,
+            "name": "Common Lounge",
+            "beds": "",
+            "extra": [
+              "Cozy Seating",
+              "Tea & Snacks"
+            ]
+          }
+        ]
+      },
+      "foodDining": [
+        {
+          "isMealProvided": true,
+          "mealsOffered": [
+            "Dinner",
+            "Breakfast"
+          ],
+          "veg": true,
+          "non-veg": true,
+          "isOutsideFoodAllowed": "true"
+        }
+      ],
+      "ratings": {
+        "location": 4.4,
+        "cleanliness": 4.4,
+        "valueForMoney": 4.3,
+        "food": 4.8,
+        "facilities": 4,
+        "checkInExperience": 4.2
+      },
+      "reviews": [
+        {
+          "custName": "Amol Patil",
+          "date": "Aug 26, 2024",
+          "categoryUsed": "Luxury Apartment",
+          "review": "Enjoyed the serene environment and the facilities.",
+          "rating": "4.3",
+          "imgs": [
+            "img1Url"
+          ]
+        },
+        {
+          "custName": "Pooja Gawde",
+          "date": "Dec 13, 2024",
+          "categoryUsed": "Luxury Apartment",
+          "review": "A wonderful place to unwind with friends and family.",
+          "rating": "4.5",
+          "imgs": [
+            "img1Url"
+          ]
+        }
+      ],
+      "info": "",
+      "activities": [
+        "Ajanta Cave Exploration",
+        "Paithani Weaving Tour",
+        "Killa Darshan"
+      ],
+      "cancellationPolicy": "Free cancellation up to 48 hours before check-in.",
+      "specialPackages": [
+        {
+          "name": "Konkan Beach Retreat",
+          "price": 3567
+        },
+        {
+          "name": "Panchgani Hill Stay",
+          "price": 3479
+        },
+        {
+          "name": "Maharashtrian Culinary Tour",
+          "price": 2369
+        }
+      ],
+      "activitiesDetails": [
+        {
+          "name": "Killa Darshan",
+          "difficulty": "Moderate",
+          "duration": "3 hours",
+          "price": 636
+        },
+        {
+          "name": "Warli Painting Workshop",
+          "difficulty": "Beginner",
+          "duration": "2 hours",
+          "price": 464
+        },
+        {
+          "name": "Kolhapuri Handicraft Tour",
+          "difficulty": "Easy",
+          "duration": "1.5 hours",
+          "price": 619
+        }
+      ],
+      "dynamicPricing": {
+        "weekday": {
+          "actual": 5200,
+          "discounted": 5089
+        },
+        "weekend": {
+          "actual": 6751,
+          "discounted": 6996
+        },
+        "peakSeason": {
+          "actual": 8533,
+          "discounted": 8930
+        }
+      },
+      "localAttractions": [
+        {
+          "name": "Sinhagad Fort",
+          "distance": "12 km",
+          "description": "A historic fort with stunning views."
+        },
+        {
+          "name": "Shivneri Fort",
+          "distance": "25 km",
+          "description": "Birthplace of Chhatrapati Shivaji Maharaj."
+        },
+        {
+          "name": "Ganpatipule Beach",
+          "distance": "30 km",
+          "description": "A serene beach with a famous temple."
+        }
+      ],
+      "weather": {
+        "currentTemp": "25°C",
+        "forecast": [
+          "Sunny",
+          "Pleasant Breeze",
+          "Cool Evenings"
+        ]
+      },
+      "transportation": {
+        "nearestAirport": "92 km",
+        "nearestRailwayStation": "42 km",
+        "shuttleService": true
+      },
+      "healthAndSafety": {
+        "emergencyContact": "+91-9227498948",
+        "firstAidAvailable": true,
+        "covidPrecautions": "Sanitized daily, mask recommended in common areas."
+      },
+      "uniqueFeatures": [
+        "Traditional Maharashtrian Wada Stay",
+        "Farm-to-Table Organic Meals",
+        "Folk Dance & Music Nights"
+      ],
+      "stayType": "tent",
+      "quantity": 1
+    },
+    {
+      "id": "3",
+      "campName": "Tranquil Hills Homestay",
+      "type": "Couple",
+      "freeServices": [
+        "Complimentary Drinks",
+        "Free Breakfast",
+        "Free WiFi"
+      ],
+      "refundPolicy": "Non-Refundable",
+      "prices": {
+        "actual": 19469,
+        "afterDiscount": 14156
+      },
+      "roomsInACamp": [
+        {
+          "type": "1 Bedroom",
+          "beds": "1 Double Bed",
+          "capacity": "sleeps 2 guests"
+        }
+      ],
+      "about": {
+        "info": "Tranquil Hills Homestay offers a peaceful and luxurious retreat surrounded by nature. Located in a picturesque setting, it's perfect for families, couples, and solo travelers.",
+        "images": [
+          "https://www.hireacamp.com/api/external/image?name=uploads/0398da99b32c489da596b9dafe7f8b97.jpeg&size=2048x2048&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/0899f9ee102d49e6b79192859cfdf60d.jpeg&size=2048x2048&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/f4409efb5e194bff96919a57d6f27984.jpeg&size=1920x1920&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/89b2639db8a64a4ba0379ff55448b70d.jpeg&size=1920x1920&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/20f0203a72e247a2bd00d46f4df26412.jpeg&size=1920x1920&q=75"
+        ]
+      },
+      "address": {
+        "village": "Pawna Nagar",
+        "tal": "Igatpuri",
+        "dist": "Nashik",
+        "location": "https://maps.app.goo.gl/Spot100Location",
+        "map": "<iframe src='https://www.google.com/maps/embed?pb=...' width='600' height='450' style='border:0;'></iframe>",
+        "landmark": "Landmark near Tranquil Hills Homestay"
+      },
+      "amenities": [
+        "Bonfire",
+        "Swimming Pool",
+        "Restaurant"
+      ],
+      "propertyLayout": {
+        "roomOptions": [
+          {
+            "img": "https://www.example.com/image1.jpg",
+            "qty": 2,
+            "name": "Deluxe Cottage",
+            "beds": "1 Queen Bed",
+            "extra": "Valley View"
+          },
+          {
+            "img": "https://www.example.com/image2.jpg",
+            "qty": 3,
+            "name": "Maharashtrian Style Wada Room",
+            "beds": "2 Single Beds",
+            "extra": "Heritage View"
+          }
+        ],
+        "sharedOptions": [
+          {
+            "img": "https://www.example.com/image3.jpg",
+            "qty": 1,
+            "name": "Common Lounge",
+            "beds": "",
+            "extra": [
+              "Cozy Seating",
+              "Tea & Snacks"
+            ]
+          }
+        ]
+      },
+      "foodDining": [
+        {
+          "isMealProvided": true,
+          "mealsOffered": [
+            "Dinner",
+            "Breakfast"
+          ],
+          "veg": true,
+          "non-veg": true,
+          "isOutsideFoodAllowed": "true"
+        }
+      ],
+      "ratings": {
+        "location": 4.9,
+        "cleanliness": 4.1,
+        "valueForMoney": 4.5,
+        "food": 4.7,
+        "facilities": 4.2,
+        "checkInExperience": 4.1
+      },
+      "reviews": [
+        {
+          "custName": "Rohan Deshmukh",
+          "date": "Jan 01, 2025",
+          "categoryUsed": "Luxury Apartment",
+          "review": "Loved the amenities and the cleanliness of the property.",
+          "rating": "4.5",
+          "imgs": [
+            "img1Url"
+          ]
+        },
+        {
+          "custName": "Aditi Kulkarni",
+          "date": "Aug 18, 2024",
+          "categoryUsed": "Luxury Apartment",
+          "review": "Highly recommended for nature lovers!",
+          "rating": "4.3",
+          "imgs": [
+            "img1Url"
+          ]
+        },
+        {
+          "custName": "Aditi Kulkarni",
+          "date": "Oct 28, 2024",
+          "categoryUsed": "Luxury Apartment",
+          "review": "The staff was very courteous and helpful.",
+          "rating": "4.6",
+          "imgs": [
+            "img1Url"
+          ]
+        },
+        {
+          "custName": "Akshay Sathe",
+          "date": "Oct 11, 2024",
+          "categoryUsed": "Luxury Apartment",
+          "review": "The staff was very courteous and helpful.",
+          "rating": "3.7",
+          "imgs": [
+            "img1Url"
+          ]
+        }
+      ],
+      "info": "",
+      "activities": [
+        "Killa Darshan",
+        "Ajanta Cave Exploration",
+        "Warli Painting Workshop"
+      ],
+      "cancellationPolicy": "Free cancellation up to 48 hours before check-in.",
+      "specialPackages": [
+        {
+          "name": "Konkan Beach Retreat",
+          "price": 3347
+        },
+        {
+          "name": "Panchgani Hill Stay",
+          "price": 3732
+        },
+        {
+          "name": "Maharashtrian Culinary Tour",
+          "price": 2607
+        }
+      ],
+      "activitiesDetails": [
+        {
+          "name": "Killa Darshan",
+          "difficulty": "Moderate",
+          "duration": "3 hours",
+          "price": 512
+        },
+        {
+          "name": "Warli Painting Workshop",
+          "difficulty": "Beginner",
+          "duration": "2 hours",
+          "price": 537
+        },
+        {
+          "name": "Kolhapuri Handicraft Tour",
+          "difficulty": "Easy",
+          "duration": "1.5 hours",
+          "price": 333
+        }
+      ],
+      "dynamicPricing": {
+        "weekday": {
+          "actual": 6211,
+          "discounted": 4533
+        },
+        "weekend": {
+          "actual": 5244,
+          "discounted": 5171
+        },
+        "peakSeason": {
+          "actual": 7550,
+          "discounted": 8431
+        }
+      },
+      "localAttractions": [
+        {
+          "name": "Sinhagad Fort",
+          "distance": "12 km",
+          "description": "A historic fort with stunning views."
+        },
+        {
+          "name": "Shivneri Fort",
+          "distance": "25 km",
+          "description": "Birthplace of Chhatrapati Shivaji Maharaj."
+        },
+        {
+          "name": "Ganpatipule Beach",
+          "distance": "30 km",
+          "description": "A serene beach with a famous temple."
+        }
+      ],
+      "weather": {
+        "currentTemp": "22°C",
+        "forecast": [
+          "Sunny",
+          "Pleasant Breeze",
+          "Cool Evenings"
+        ]
+      },
+      "transportation": {
+        "nearestAirport": "60 km",
+        "nearestRailwayStation": "42 km",
+        "shuttleService": true
+      },
+      "healthAndSafety": {
+        "emergencyContact": "+91-7355722380",
+        "firstAidAvailable": true,
+        "covidPrecautions": "Sanitized daily, mask recommended in common areas."
+      },
+      "uniqueFeatures": [
+        "Traditional Maharashtrian Wada Stay",
+        "Farm-to-Table Organic Meals",
+        "Folk Dance & Music Nights"
+      ],
+      "stayType": "tent",
+      "quantity": 1
+    },
+    {
+      "id": "4",
+      "campName": "Golden Meadows Stay",
+      "type": "Luxury",
+      "freeServices": [
+        "Free Breakfast",
+        "Free WiFi",
+        "Complimentary Drinks"
+      ],
+      "refundPolicy": "Non-Refundable",
+      "prices": {
+        "actual": 28048,
+        "afterDiscount": 18922
+      },
+      "roomsInACamp": [
+        {
+          "type": "1 Bedroom",
+          "beds": "1 Double Bed",
+          "capacity": "sleeps 2 guests"
+        }
+      ],
+      "about": {
+        "info": "Golden Meadows Stay offers a peaceful and luxurious retreat surrounded by nature. Located in a picturesque setting, it's perfect for families, couples, and solo travelers.",
+        "images": [
+          "https://www.hireacamp.com/api/external/image?name=uploads/5cd7e2691d734e11bc42a583a6e0bb08.jpeg&size=3840x3840&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/20a917fd62b5482da3921f458fd924bd.jpeg&size=1920x1920&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/240699d5826e4392a28ab11394f956bf.jpeg&size=3840x3840&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/497e755f119a4198a5e0b20d89f742eb.jpeg&size=3840x3840&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/78df0b8ba25b43c78ec3134e485a3bbe.jpeg&size=3840x3840&q=75"
+        ]
+      },
+      "address": {
+        "village": "Pawna Nagar",
+        "tal": "Hingna",
+        "dist": "Nagpur",
+        "location": "https://maps.app.goo.gl/Spot100Location",
+        "map": "<iframe src='https://www.google.com/maps/embed?pb=...' width='600' height='450' style='border:0;'></iframe>",
+        "landmark": "Landmark near Golden Meadows Stay"
+      },
+      "amenities": [
+        "Bonfire",
+        "Caretaker",
+        "Restaurant",
+        "Game Room",
+        "Barbeque",
+        "Swimming Pool"
+      ],
+      "propertyLayout": {
+        "roomOptions": [
+          {
+            "img": "https://www.example.com/image1.jpg",
+            "qty": 2,
+            "name": "Deluxe Cottage",
+            "beds": "1 Queen Bed",
+            "extra": "Valley View"
+          },
+          {
+            "img": "https://www.example.com/image2.jpg",
+            "qty": 3,
+            "name": "Maharashtrian Style Wada Room",
+            "beds": "2 Single Beds",
+            "extra": "Heritage View"
+          }
+        ],
+        "sharedOptions": [
+          {
+            "img": "https://www.example.com/image3.jpg",
+            "qty": 1,
+            "name": "Common Lounge",
+            "beds": "",
+            "extra": [
+              "Cozy Seating",
+              "Tea & Snacks"
+            ]
+          }
+        ]
+      },
+      "foodDining": [
+        {
+          "isMealProvided": true,
+          "mealsOffered": [
+            "Dinner",
+            "Breakfast"
+          ],
+          "veg": true,
+          "non-veg": true,
+          "isOutsideFoodAllowed": "true"
+        }
+      ],
+      "ratings": {
+        "location": 4.7,
+        "cleanliness": 3.8,
+        "valueForMoney": 3.4,
+        "food": 4,
+        "facilities": 4,
+        "checkInExperience": 4.8
+      },
+      "reviews": [
+        {
+          "custName": "Sanjana Bhise",
+          "date": "Aug 22, 2024",
+          "categoryUsed": "Luxury Apartment",
+          "review": "Enjoyed the serene environment and the facilities.",
+          "rating": "5.0",
+          "imgs": [
+            "img1Url"
+          ]
+        },
+        {
+          "custName": "Kiran Gaikwad",
+          "date": "Nov 28, 2024",
+          "categoryUsed": "Luxury Apartment",
+          "review": "Loved the amenities and the cleanliness of the property.",
+          "rating": "4.6",
+          "imgs": [
+            "img1Url"
+          ]
+        },
+        {
+          "custName": "Neha Pawar",
+          "date": "Aug 06, 2024",
+          "categoryUsed": "Luxury Apartment",
+          "review": "The staff was very courteous and helpful.",
+          "rating": "3.7",
+          "imgs": [
+            "img1Url"
+          ]
+        },
+        {
+          "custName": "Pooja Gawde",
+          "date": "Nov 30, 2024",
+          "categoryUsed": "Luxury Apartment",
+          "review": "Loved the amenities and the cleanliness of the property.",
+          "rating": "3.9",
+          "imgs": [
+            "img1Url"
+          ]
+        },
+        {
+          "custName": "Amol Patil",
+          "date": "Jan 10, 2025",
+          "categoryUsed": "Luxury Apartment",
+          "review": "Highly recommended for nature lovers!",
+          "rating": "4.1",
+          "imgs": [
+            "img1Url"
+          ]
+        }
+      ],
+      "info": "",
+      "activities": [
+        "Warli Painting Workshop",
+        "Lonavala Trekking",
+        "Kolhapuri Handicraft Shopping"
+      ],
+      "cancellationPolicy": "Free cancellation up to 48 hours before check-in.",
+      "specialPackages": [
+        {
+          "name": "Konkan Beach Retreat",
+          "price": 3504
+        },
+        {
+          "name": "Panchgani Hill Stay",
+          "price": 4054
+        },
+        {
+          "name": "Maharashtrian Culinary Tour",
+          "price": 2062
+        }
+      ],
+      "activitiesDetails": [
+        {
+          "name": "Killa Darshan",
+          "difficulty": "Moderate",
+          "duration": "3 hours",
+          "price": 848
+        },
+        {
+          "name": "Warli Painting Workshop",
+          "difficulty": "Beginner",
+          "duration": "2 hours",
+          "price": 492
+        },
+        {
+          "name": "Kolhapuri Handicraft Tour",
+          "difficulty": "Easy",
+          "duration": "1.5 hours",
+          "price": 605
+        }
+      ],
+      "dynamicPricing": {
+        "weekday": {
+          "actual": 4755,
+          "discounted": 6325
+        },
+        "weekend": {
+          "actual": 6968,
+          "discounted": 7958
+        },
+        "peakSeason": {
+          "actual": 7784,
+          "discounted": 10132
+        }
+      },
+      "localAttractions": [
+        {
+          "name": "Sinhagad Fort",
+          "distance": "12 km",
+          "description": "A historic fort with stunning views."
+        },
+        {
+          "name": "Shivneri Fort",
+          "distance": "25 km",
+          "description": "Birthplace of Chhatrapati Shivaji Maharaj."
+        },
+        {
+          "name": "Ganpatipule Beach",
+          "distance": "30 km",
+          "description": "A serene beach with a famous temple."
+        }
+      ],
+      "weather": {
+        "currentTemp": "23°C",
+        "forecast": [
+          "Sunny",
+          "Pleasant Breeze",
+          "Cool Evenings"
+        ]
+      },
+      "transportation": {
+        "nearestAirport": "197 km",
+        "nearestRailwayStation": "96 km",
+        "shuttleService": true
+      },
+      "healthAndSafety": {
+        "emergencyContact": "+91-8883601544",
+        "firstAidAvailable": true,
+        "covidPrecautions": "Sanitized daily, mask recommended in common areas."
+      },
+      "uniqueFeatures": [
+        "Traditional Maharashtrian Wada Stay",
+        "Farm-to-Table Organic Meals",
+        "Folk Dance & Music Nights"
+      ],
+      "stayType": "tent",
+      "quantity": 1
+    }
+  ],
+  "cart": [
+    {
+      "id": "1",
+      "campName": "Skyline View Apartments",
+      "type": "Luxury Apartment",
+      "freeServices": [
+        "Free Gym Access",
+        "Free Breakfast",
+        "Free Welcome Drinks"
+      ],
+      "refundPolicy": "Fully Refundable",
+      "prices": {
+        "actual": 12429,
+        "afterDiscount": 8775
+      },
+      "roomsInACamp": [
+        {
+          "type": "1 Bedroom",
+          "beds": "2 Single Beds",
+          "capacity": "Sleeps 6 guests"
+        }
+      ],
+      "about": {
+        "info": "Skyline View Apartments offers a perfect blend of luxury and comfort near popular tourist destinations in Maharashtra. Enjoy modern amenities, breathtaking views, and unparalleled hospitality.",
+        "images": [
+          "https://www.hireacamp.com/api/external/image?name=uploads/04cb48d0f420423088ac6eb0c72f669b.jpeg&size=1080x1080&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/cb04240aa7fd4662b16972124a8aa5e3.jpeg&size=640x640&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/fa1feaa55cb04810bab3c2200258adb7.jpeg&size=3840x3840&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/3c82500d18ab4e56bca2f55292728a63.jpeg&size=3840x3840&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/6aa330278f77470b8b34256057b1e343.jpeg&size=3840x3840&q=75"
+        ]
+      },
+      "address": {
+        "village": "Village near Skyline View Apartments",
+        "tal": "Taluka near Skyline View Apartments",
+        "dist": "District near Skyline View Apartments",
+        "location": "https://maps.app.goo.gl/Spot100Location",
+        "map": "<iframe src='https://www.google.com/maps/embed?pb=...' width='600' height='450' style='border:0;'></iframe>",
+        "landmark": "Near Pawna Dam, Spot 100"
+      },
+      "amenities": [
+        "Barbeque",
+        "Lawn",
+        "Spa"
+      ],
+      "propertyLayout": {
+        "RoomOptions": [
+          {
+            "img": "https://www.hireacamp.com/api/external/image?name=uploads/25d871727b0547288a2e4ba6ef05a752.jpeg&size=3840x3840&q=75",
+            "qty": 3,
+            "name": "King Suite",
+            "beds": "1 King Bed",
+            "extra": "City View"
+          }
+        ],
+        "sharedOptions": [
+          {
+            "img": "https://www.hireacamp.com/api/external/image?name=uploads/6aa330278f77470b8b34256057b1e343.jpeg&size=3840x3840&q=75",
+            "qty": 1,
+            "name": "Shared Lounge",
+            "beds": "",
+            "extra": [
+              "Hair Dryer",
+              "Toiletries"
+            ]
+          }
+        ]
+      },
+      "foodDining": [
+        {
+          "isMealProvided": true,
+          "mealsOffered": [
+            "Dinner",
+            "Breakfast"
+          ],
+          "veg": true,
+          "non-veg": true,
+          "isOutsideFoodAllowed": "true"
+        }
+      ],
+      "ratings": {
+        "location": 4.5,
+        "cleanliness": 4.6,
+        "valueForMoney": 3.3,
+        "food": 5,
+        "facilities": 4.8,
+        "checkInExperience": 3.6
+      },
+      "reviews": [
+        {
+          "custName": "Rohan Deshmukh",
+          "date": "Jan 09, 2025",
+          "categoryUsed": "Luxury Apartment",
+          "review": "Highly recommended for nature lovers!",
+          "rating": "3.8",
+          "imgs": [
+            "https://www.hireacamp.com/api/external/image?name=uploads/deae75f865d642a5a02509e9565f493a.jpeg&size=3840x3840&q=75"
+          ]
+        },
+        {
+          "custName": "Akshay Sathe",
+          "date": "Oct 22, 2024",
+          "categoryUsed": "Luxury Apartment",
+          "review": "The staff was very courteous and helpful.",
+          "rating": "3.7",
+          "imgs": [
+            "https://www.hireacamp.com/api/external/image?name=uploads/07b83e830eef41ba80ebc6fad2aba2dd.jpeg&size=3840x3840&q=75"
+          ]
+        }
+      ],
+      "cancellationPolicy": "Free cancellation up to 48 hours before check-in.",
+      "specialPackages": [
+        {
+          "name": "Monsoon Getaway",
+          "price": 3000
+        },
+        {
+          "name": "Cultural Maharashtra Tour",
+          "price": 5000
+        }
+      ],
+      "activitiesDetails": [
+        {
+          "name": "Trekking at Rajmachi Fort",
+          "difficulty": "Moderate",
+          "duration": "3 hours",
+          "price": 500
+        },
+        {
+          "name": "Boat Ride at Pawna Lake",
+          "difficulty": "Easy",
+          "duration": "1 hour",
+          "price": 300
+        }
+      ],
+      "dynamicPricing": {
+        "weekday": {
+          "actual": 9000,
+          "discounted": 7200
+        },
+        "weekend": {
+          "actual": 12000,
+          "discounted": 9600
+        },
+        "peakSeason": {
+          "actual": 15000,
+          "discounted": 12000
+        }
+      },
+      "localAttractions": [
+        {
+          "name": "Lonavala",
+          "distance": "10 km",
+          "description": "A popular hill station known for its scenic beauty."
+        },
+        {
+          "name": "Karla Caves",
+          "distance": "8 km",
+          "description": "Ancient Buddhist rock-cut caves."
+        }
+      ],
+      "weather": {
+        "currentTemp": "26°C",
+        "forecast": [
+          "Sunny",
+          "Cloudy",
+          "Light Rain"
+        ]
+      },
+      "transportation": {
+        "nearestAirport": "Pune Airport - 65 km",
+        "nearestRailwayStation": "Lonavala Railway Station - 12 km",
+        "shuttleService": true
+      },
+      "healthAndSafety": {
+        "emergencyContact": "+91-9876543210",
+        "firstAidAvailable": true,
+        "covidPrecautions": "Sanitized regularly, masks mandatory in common areas."
+      },
+      "uniqueFeatures": [
+        "Scenic Views",
+        "Maharashtrian Cuisine",
+        "Traditional Décor"
+      ],
+      "stayType": "apartments",
+      "quantity": 1
+    },
+    {
+      "id": "4",
+      "campName": "Aurora Valley Camps",
+      "type": "Eco Tent",
+      "freeServices": [
+        "Free WiFi"
+      ],
+      "refundPolicy": "Fully Refundable",
+      "prices": {
+        "actual": 3735,
+        "afterDiscount": 2762
+      },
+      "roomsInACamp": [
+        {
+          "type": "Traditional Bamboo Hut",
+          "beds": "1 Double Bed with Local Handmade Sheets",
+          "capacity": "sleeps 2 guests comfortably"
+        }
+      ],
+      "about": {
+        "info": "Aurora Valley Camps offers a tranquil stay with scenic beauty in Nashik.",
+        "images": [
+          "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/98/ec/e9/paradise-tent-resort.jpg?w=1200&h=-1&s=1",
+          "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/98/ec/b4/paradise-tent-resort.jpg?w=1200&h=-1&s=1",
+          "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/98/ed/00/paradise-tent-resort.jpg?w=1200&h=-1&s=1",
+          "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/98/ed/00/paradise-tent-resort.jpg?w=1200&h=-1&s=1",
+          "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/98/ed/98/paradise-tent-resort.jpg?w=900&h=-1&s=1"
+        ]
+      },
+      "address": {
+        "landmark": "Landmark near Aurora Valley Camps",
+        "village": "Village near Hilltop Haven",
+        "tal": "Karvir",
+        "dist": "Kolhapur",
+        "location": "https://maps.app.goo.gl/QMyuhDWn6MmUd2CPA"
+      },
+      "amenities": [
+        "Trekking",
+        "Yoga Sessions"
+      ],
+      "propertyLayout": {
+        "roomOptions": [
+          {
+            "img": "https://www.hireacamp.com/api/external/image?name=uploads/4afa0476f5994717be5001c8145667e2.jpg&size=1080x1080&q=75",
+            "qty": 4,
+            "name": "Luxury Tent",
+            "beds": "1 Queen Bed",
+            "extra": "Garden View"
+          }
+        ],
+        "sharedOptions": [
+          {
+            "img": "https://www.hireacamp.com/api/external/image?name=uploads/15c1de0bfbe443dfbd8c7df2d1a46c9c.jpeg&size=1080x1080&q=75",
+            "qty": 2,
+            "name": "Shared Bathroom",
+            "beds": "",
+            "extra": [
+              "Solar-heated water"
+            ]
+          }
+        ]
+      },
+      "foodDining": [
+        {
+          "isMealProvided": true,
+          "mealsOffered": [
+            "Authentic Maharashtrian Dinner",
+            "Breakfast",
+            "Snacks",
+            "Desserts",
+            "Evening Tea/Coffee"
+          ],
+          "veg": true,
+          "non-veg": false,
+          "isOutsideFoodAllowed": false
+        }
+      ],
+      "ratings": {
+        "location": 3.7,
+        "cleanliness": 4.7,
+        "valueForMoney": 3.4,
+        "food": 4.5,
+        "facilities": 3.5,
+        "checkInExperience": 3.8
+      },
+      "reviews": [
+        {
+          "custName": "Rahul Verma",
+          "date": "25-3-2023",
+          "categoryUsed": "Standard Tent",
+          "review": "An unforgettable camping experience under the stars.",
+          "rating": 4,
+          "imgs": [
+            "https://www.hireacamp.com/api/external/image?name=uploads/07846208b9394202b041a0b5fadfece5.jpeg&size=3840x3840&q=75",
+            "https://www.hireacamp.com/api/external/image?name=uploads/0d65dfb9e62e4f3b9b6df0f7439e3da9.jpg&size=1080x1080&q=75",
+            "https://www.hireacamp.com/api/external/image?name=uploads/bf97846fa6ac4fe0932bfff8934401f2.jpeg&size=1080x1080&q=75"
+          ]
+        },
+        {
+          "custName": "Priya Menon",
+          "date": "21-1-2024",
+          "categoryUsed": "Standard Tent",
+          "review": "Enjoyed the yoga sessions and the peaceful environment.",
+          "rating": 5,
+          "imgs": [
+            "https://www.hireacamp.com/api/external/image?name=uploads/70bc5a57119a47c990bddab29430a47f.jpg&size=1080x1080&q=75",
+            "https://www.hireacamp.com/api/external/image?name=uploads/309f8cc0c9484e0497ed418f24fad64e.jpg&size=1080x1080&q=75"
+          ]
+        },
+        {
+          "custName": "Simran Kaur",
+          "date": "8-8-2023",
+          "categoryUsed": "Deluxe Tent",
+          "review": "Perfect for a romantic getaway with a serene view.",
+          "rating": 4,
+          "imgs": [
+            "https://www.hireacamp.com/api/external/image?name=uploads/5125fc215d984eb2a1f6ac83db9570f1.jpg&size=1080x1080&q=75",
+            "https://www.hireacamp.com/api/external/image?name=uploads/d0d334173fd9444f900665c6a6f1b001.jpg&size=1080x1080&q=75"
+          ]
+        },
+        {
+          "custName": "Vikram Das",
+          "date": "2025-01-15",
+          "categoryUsed": "Luxury Tent",
+          "review": "A memorable experience with thrilling adventure activities.",
+          "rating": 5
+        },
+        {
+          "custName": "Rohit Sharma",
+          "date": "2025-01-15",
+          "categoryUsed": "Luxury Tent",
+          "review": "Loved the peaceful surroundings and the bonfire experience.",
+          "rating": 4
+        },
+        {
+          "custName": "Rohit Sharma",
+          "date": "2025-01-15",
+          "categoryUsed": "Luxury Tent",
+          "review": "Enjoyed the yoga sessions and the peaceful environment.",
+          "rating": 5
+        }
+      ],
+      "info": "A serene spot known for its connection to nature at Hilltop Haven.",
+      "activities": [
+        "Zip Lining",
+        "River Rafting",
+        "Paragliding"
+      ],
+      "cancellationPolicy": "Free cancellation up to 48 hours before check-in.",
+      "specialPackages": [
+        {
+          "name": "Romantic Getaway",
+          "price": 1500
+        },
+        {
+          "name": "Family Adventure",
+          "price": 2000
+        },
+        {
+          "name": "Yoga Retreat",
+          "price": 1200
+        }
+      ],
+      "activitiesDetails": [
+        {
+          "name": "Zip Lining",
+          "difficulty": "Intermediate",
+          "duration": "1 hour",
+          "price": 500
+        },
+        {
+          "name": "River Rafting",
+          "difficulty": "Advanced",
+          "duration": "3 hours",
+          "price": 1200
+        },
+        {
+          "name": "Bird Watching",
+          "difficulty": "Beginner",
+          "duration": "2 hours",
+          "price": 300
+        }
+      ],
+      "dynamicPricing": {
+        "weekday": {
+          "actual": 3735,
+          "discounted": 2762
+        },
+        "weekend": {
+          "actual": 4482,
+          "discounted": 3314.4
+        },
+        "peakSeason": {
+          "actual": 5602.5,
+          "discounted": 4143
+        }
+      },
+      "localAttractions": [
+        {
+          "name": "Waterfall Trek",
+          "distance": "3 km",
+          "description": "A serene waterfall surrounded by lush greenery."
+        },
+        {
+          "name": "Historical Fort",
+          "distance": "10 km",
+          "description": "A fort with rich history and scenic views."
+        },
+        {
+          "name": "Wildlife Sanctuary",
+          "distance": "15 km",
+          "description": "Home to various exotic flora and fauna."
+        }
+      ],
+      "weather": {
+        "currentTemp": "28°C",
+        "forecast": [
+          "Sunny",
+          "Partly Cloudy",
+          "Rain"
+        ]
+      },
+      "transportation": {
+        "nearestAirport": "50 km",
+        "nearestRailwayStation": "20 km",
+        "shuttleService": true
+      },
+      "healthAndSafety": {
+        "emergencyContact": "+91-1234567890",
+        "firstAidAvailable": true,
+        "covidPrecautions": "Sanitized regularly, mask mandatory in common areas."
+      },
+      "uniqueFeatures": [
+        "Eco-friendly construction",
+        "Solar-powered amenities",
+        "Themed cultural evenings"
+      ],
+      "stayType": "tent",
+      "quantity": 1
+    },
+    {
+      "id": "3",
+      "campName": "Hilltop Haven Flats",
+      "type": "Deluxe Apartment",
+      "freeServices": [
+        "Free WiFi"
+      ],
+      "refundPolicy": "Non-Refundable",
+      "prices": {
+        "actual": 13900,
+        "afterDiscount": 11643
+      },
+      "roomsInACamp": [
+        {
+          "type": "2 Bedrooms",
+          "beds": "1 King Bed",
+          "capacity": "Sleeps 2 guests"
+        }
+      ],
+      "about": {
+        "info": "Hilltop Haven Flats offers a perfect blend of luxury and comfort near popular tourist destinations in Maharashtra. Enjoy modern amenities, breathtaking views, and unparalleled hospitality.",
+        "images": [
+          "https://www.hireacamp.com/api/external/image?name=uploads/5560c255e3d64427a0c05da767a7f26d.jpeg&size=2048x2048&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/de09866e4e2545788a8ba61658d65fca.jpeg&size=3840x3840&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/ec99a87c24ed4ccfb0363382ec8b2722.jpeg&size=3840x3840&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/0cf33d4312bf459291d1da5cf76168bf.jpeg&size=3840x3840&q=75",
+          "https://www.hireacamp.com/api/external/image?name=uploads/0cf33d4312bf459291d1da5cf76168bf.jpeg&size=3840x3840&q=75"
+        ]
+      },
+      "address": {
+        "village": "Village near Hilltop Haven Flats",
+        "tal": "Taluka near Hilltop Haven Flats",
+        "dist": "District near Hilltop Haven Flats",
+        "location": "https://maps.app.goo.gl/Spot100Location",
+        "map": "<iframe src='https://www.google.com/maps/embed?pb=...' width='600' height='450' style='border:0;'></iframe>",
+        "landmark": "Near Pawna Dam, Spot 100"
+      },
+      "amenities": [
+        "Game Room",
+        "Gym",
+        "Barbeque",
+        "Swimming Pool",
+        "Lawn"
+      ],
+      "propertyLayout": {
+        "RoomOptions": [
+          {
+            "img": "https://www.hireacamp.com/api/external/image?name=uploads/fe0bf02edbb34eaf876304a0bfff2c48.jpeg&size=3840x3840&q=75",
+            "qty": 3,
+            "name": "Deluxe Room",
+            "beds": "2 Queen Beds",
+            "extra": "City View"
+          }
+        ],
+        "sharedOptions": [
+          {
+            "img": "https://www.hireacamp.com/api/external/image?name=uploads/fe0bf02edbb34eaf876304a0bfff2c48.jpeg&size=3840x3840&q=75",
+            "qty": 3,
+            "name": "Shared Lounge",
+            "beds": "",
+            "extra": [
+              "Hair Dryer",
+              "Toiletries"
+            ]
+          }
+        ]
+      },
+      "foodDining": [
+        {
+          "isMealProvided": true,
+          "mealsOffered": [
+            "Dinner",
+            "Breakfast"
+          ],
+          "veg": true,
+          "non-veg": true,
+          "isOutsideFoodAllowed": "true"
+        }
+      ],
+      "ratings": {
+        "location": 4.4,
+        "cleanliness": 3.6,
+        "valueForMoney": 4.5,
+        "food": 4.5,
+        "facilities": 4.4,
+        "checkInExperience": 3.8
+      },
+      "reviews": [
+        {
+          "custName": "Neha Pawar",
+          "date": "Jan 15, 2025",
+          "categoryUsed": "Luxury Apartment",
+          "review": "Enjoyed the serene environment and the facilities.",
+          "rating": "4.4",
+          "imgs": [
+            "https://www.hireacamp.com/api/external/image?name=uploads/3356981cce9140d8a8085edb6654b3b6.jpeg&size=3840x3840&q=75",
+            "https://www.hireacamp.com/api/external/image?name=uploads/4976b649186b4537b62601f52e2a1cda.jpeg&size=3840x3840&q=75"
+          ]
+        },
+        {
+          "custName": "Sneha Jadhav",
+          "date": "Aug 27, 2024",
+          "categoryUsed": "Luxury Apartment",
+          "review": "Excellent service and comfortable stay.",
+          "rating": "4.7",
+          "imgs": [
+            "https://www.hireacamp.com/api/external/image?name=uploads/8c86f9fcbbbe477cba1b1af5d7968281.jpeg&size=1920x1920&q=75"
+          ]
+        }
+      ],
+      "cancellationPolicy": "Free cancellation up to 48 hours before check-in.",
+      "specialPackages": [
+        {
+          "name": "Monsoon Getaway",
+          "price": 3000
+        },
+        {
+          "name": "Cultural Maharashtra Tour",
+          "price": 5000
+        }
+      ],
+      "activitiesDetails": [
+        {
+          "name": "Trekking at Rajmachi Fort",
+          "difficulty": "Moderate",
+          "duration": "3 hours",
+          "price": 500
+        },
+        {
+          "name": "Boat Ride at Pawna Lake",
+          "difficulty": "Easy",
+          "duration": "1 hour",
+          "price": 300
+        }
+      ],
+      "dynamicPricing": {
+        "weekday": {
+          "actual": 9000,
+          "discounted": 7200
+        },
+        "weekend": {
+          "actual": 12000,
+          "discounted": 9600
+        },
+        "peakSeason": {
+          "actual": 15000,
+          "discounted": 12000
+        }
+      },
+      "localAttractions": [
+        {
+          "name": "Lonavala",
+          "distance": "10 km",
+          "description": "A popular hill station known for its scenic beauty."
+        },
+        {
+          "name": "Karla Caves",
+          "distance": "8 km",
+          "description": "Ancient Buddhist rock-cut caves."
+        }
+      ],
+      "weather": {
+        "currentTemp": "26°C",
+        "forecast": [
+          "Sunny",
+          "Cloudy",
+          "Light Rain"
+        ]
+      },
+      "transportation": {
+        "nearestAirport": "Pune Airport - 65 km",
+        "nearestRailwayStation": "Lonavala Railway Station - 12 km",
+        "shuttleService": true
+      },
+      "healthAndSafety": {
+        "emergencyContact": "+91-9876543210",
+        "firstAidAvailable": true,
+        "covidPrecautions": "Sanitized regularly, masks mandatory in common areas."
+      },
+      "uniqueFeatures": [
+        "Scenic Views",
+        "Maharashtrian Cuisine",
+        "Traditional Décor"
+      ],
+      "stayType": "apartments",
+      "quantity": 1
+    }
+  ],
   "bookNow": [
     {
       "id": "6f4f",
@@ -74738,9 +76085,115 @@
           "totalPrice": 7383
         }
       ]
+    },
+    {
+      "bookings": [
+        {
+          "campId": "1",
+          "campName": "Skyline View Apartments",
+          "fromDate": "2026-04-21",
+          "toDate": "2026-04-24",
+          "adults": 2,
+          "children": 1,
+          "totalGuests": 3,
+          "pricePerNight": 8775,
+          "totalPrice": 26325
+        }
+      ],
+      "id": "VSix9PR"
+    },
+    {
+      "bookings": [
+        {
+          "campId": "1",
+          "campName": "Skyline View Apartments",
+          "fromDate": "2026-04-23",
+          "toDate": "2026-04-25",
+          "adults": 2,
+          "children": 0,
+          "totalGuests": 2,
+          "pricePerNight": 8775,
+          "totalPrice": 17550
+        }
+      ],
+      "id": "L7lUaoC"
+    },
+    {
+      "bookings": [
+        {
+          "campId": "1",
+          "campName": "Skyline View Apartments",
+          "fromDate": "2026-05-06",
+          "toDate": "2026-05-27",
+          "adults": 1,
+          "children": 0,
+          "totalGuests": 1,
+          "pricePerNight": 8775,
+          "totalPrice": 184275
+        },
+        {
+          "campId": "4",
+          "campName": "Aurora Valley Camps",
+          "fromDate": "2026-05-06",
+          "toDate": "2026-05-07",
+          "adults": 1,
+          "children": 2,
+          "totalGuests": 3,
+          "pricePerNight": 2762,
+          "totalPrice": 2762
+        }
+      ],
+      "id": "YwCG0AN"
     }
   ],
-  "bookingDetails": [],
+  "bookingDetails": [
+    {
+      "userId": "mo78orn5",
+      "userDetails": {
+        "name": "Suhani",
+        "email": "suhani123@gmail.com",
+        "phone": "8797554425",
+        "paymentMethod": "UPI"
+      },
+      "bookings": [
+        {
+          "campId": "1",
+          "campName": "Skyline View Apartments",
+          "fromDate": "2025-03-02",
+          "toDate": "2025-03-04",
+          "adults": 2,
+          "children": 2,
+          "totalGuests": 4,
+          "pricePerNight": 8775,
+          "totalPrice": 17550
+        }
+      ],
+      "id": 1
+    },
+    {
+      "userId": "moa61nb8",
+      "userDetails": {
+        "name": "Yogita Sharma",
+        "email": "yogitas9779@gmail.com",
+        "phone": "9876543222",
+        "paymentMethod": "Net Banking"
+      },
+      "bookings": [
+        {
+          "campId": "1",
+          "campName": "Skyline View Apartments",
+          "fromDate": "2025-03-02",
+          "toDate": "2025-03-04",
+          "adults": 2,
+          "children": 2,
+          "totalGuests": 4,
+          "pricePerNight": 8775,
+          "totalPrice": 17550
+        }
+      ],
+      "id": 2
+    }
+  ],
   "statistics": [
     {
       "id": "1",
